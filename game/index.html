@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBORNE — Court of the Turning Sea</title>
+<meta name="description" content="An original turn-based card duel against the Drowned Admiral, where a swinging tide dial empowers Tide and Reef creatures in turn.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #030f1d; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; box-shadow: 0 0 60px rgba(20,110,160,0.35); }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="TIDEBORNE, Court of the Turning Sea: a turn-based card duel. Play cards with keys 1 to 7 or the mouse, click a ready creature then its target to attack, Enter ends your turn. The tide dial swings each round and empowers Tide or Reef creatures."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
